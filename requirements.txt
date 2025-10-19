@@ -1,0 +1,15 @@
+PyQt5==5.15.11
+pandas==2.3.3
+scholarly==1.7.11
+arxiv==2.2.0
+numpy==2.3.4
+requests==2.32.3
+beautifulsoup4==4.12.3
+selenium==4.27.1
+webdriver-manager==4.0.2
+undetected-chromedriver==3.5.5
+fake-useragent==1.5.1
+
+
+
+

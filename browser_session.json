@@ -1,0 +1,26 @@
+{
+  "cookies": [
+    {
+      "domain": ".google.com",
+      "expiry": 1776650190,
+      "httpOnly": true,
+      "name": "NID",
+      "path": "/",
+      "sameSite": "None",
+      "secure": true,
+      "value": "525=hlt5PXvVzsN_vLTUFNw7Iy3Dd-07zZjVUuSWQxjyRBTop5VOtKqviAgDyjwbeItg-sNfWBXG1tR1kXIFfkGdym6Vp7GCc9m08PzRZRTkq6MHD4IbF_r25xSBHYbMmAqtoksBw6z623xCjFnXZMmljSDO3VYqWsfFU5X8T6wAhsCNaZMuqrv0_1pk9C4U8A_ieMXBK8fCfC3CpVb9fbSNHDH4sSB96vLXiy5NVlbnk_Y-kl6U"
+    },
+    {
+      "domain": ".google.com",
+      "expiry": 1776389667,
+      "httpOnly": true,
+      "name": "AEC",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": true,
+      "value": "AaJma5vWWizAntPvRyA-VLz5AFwrVkkFstaO3CmQZR90IwB1AwQJYIvZOMw"
+    }
+  ],
+  "current_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DCHERAGUI%2BMohamed%2BAmine%2Bgoogle%2Bscholar%26sei%3DKUb0aJ2oCMjt7_UP5cqDmQc&q=EgQpa8_KGKmM0ccGIjApAMZu_qKiWdhBmUA8NTaA2VxclH8aHZb9U2ocy0yaelQcscACLURzqJpGjShNKHkyAVJaAUM",
+  "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) EdgiOS/121.0.2277.107 Version/17.0 Mobile/15E148 Safari/604.1"
+}
